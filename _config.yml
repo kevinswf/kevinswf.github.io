@@ -187,6 +187,11 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - markdown_generator
   - vendor
 keep_files:
   - .git
@@ -218,7 +223,7 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: trufale
+    output: false
     permalink: /:collection/:path/
   publications:
     output: true
