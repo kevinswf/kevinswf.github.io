@@ -13,7 +13,7 @@ title                    : "Kevin Fan"
 title_separator          : "-"
 name                     : &name "Kevin Fan"
 description              : &description "personal description"
-url                      : https://kevinswf.github.io
+url                      : https://kevinfan.com
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "kevinswf/kevinswf.github.io"
 
@@ -76,7 +76,7 @@ author:
   xing             : # Username
   youtube          : "kevinfan44"
   zhihu            : # Username
-  cv               : "https://kevinswf.github.io/files/kevin_fan.pdf"
+  cv               : "https://kevinfan.com/files/kevin_fan.pdf"
 
 # Publication Category - The following the list of publication categories and their headings
 #publication_category:
