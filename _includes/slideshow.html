@@ -1,0 +1,39 @@
+{% comment %}
+  Slideshow of every image in /images/slideshow/, played in filename order.
+  Name files like "01-my-project.jpg": the number sets the order and the rest
+  becomes the image description ("my project") for screen readers.
+  Headings shown on the images are set in /_data/slideshow.yml.
+  Optional: {% raw %}{% include slideshow.html interval=5000 %}{% endraw %} (milliseconds per image)
+{% endcomment %}
+{% include base_path %}
+{% assign slide_types = ".jpg,.jpeg,.png,.gif,.webp,.avif,.svg" | split: "," %}
+{% assign slide_files = site.static_files | where_exp: "file", "file.path contains '/images/slideshow/'" | sort: "path" %}
+{% assign slide_count = 0 %}
+{% capture slides %}
+{% for file in slide_files %}
+  {% assign ext = file.extname | downcase %}
+  {% if slide_types contains ext %}
+    {% assign words = file.basename | replace: "_", "-" | split: "-" %}
+    {% assign number = words[0] | plus: 0 %}
+    {% if number > 0 and words.size > 1 %}{% assign words = words | shift %}{% endif %}
+    {% assign key = words | join: "-" | downcase %}
+    {% assign heading = site.data.slideshow[key] %}
+    <div class="slideshow__slide{% if slide_count == 0 %} is-active{% endif %}"><img src="{{ base_path }}{{ file.path | uri_escape }}" alt="{{ words | join: " " | escape }}">{% if heading %}<div class="slideshow__heading">{{ heading | escape }}</div>{% endif %}</div>
+    {% assign slide_count = slide_count | plus: 1 %}
+  {% endif %}
+{% endfor %}
+{% endcapture %}
+{% if slide_count > 0 %}
+<div class="slideshow" role="region" aria-roledescription="carousel" aria-label="Project highlights" data-interval="{{ include.interval | default: 5000 }}">
+<div class="slideshow__stage">
+{{ slides }}
+<button type="button" class="slideshow__arrow slideshow__arrow--prev" aria-label="Previous image" hidden><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+<button type="button" class="slideshow__arrow slideshow__arrow--next" aria-label="Next image" hidden><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+</div>
+<div class="slideshow__controls" hidden>
+<button type="button" class="slideshow__toggle" aria-label="Pause slideshow"><i class="fas fa-pause" aria-hidden="true"></i></button>
+<div class="slideshow__dots"></div>
+</div>
+</div>
+<script src="{{ base_path }}/assets/js/slideshow.js" defer></script>
+{% endif %}

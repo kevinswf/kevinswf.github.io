@@ -9,6 +9,8 @@ redirect_from:
 <div style="text-align: justify;">
 <p>I research, design, and develop interactive systems and user experience for emerging technologies and products.</p>
 
+{% include slideshow.html %}
+
 <p>
 I am the Digital Experience Lead at Fujitsu, where I build solutions for Digital Twins, XR, and Generative AI technologies.
 Previously, I was a Senior HCI researcher at Huawei Canada, creating novel human interfaces and intuitive user experiences for mobile devices, wearables, and vehicles.

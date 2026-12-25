@@ -1,0 +1,11 @@
+# Headings for the front page slideshow (images/slideshow/).
+# Use the image's filename without its number and extension, with "-" for "_":
+#   02-glasses_watch.jpg  ->  glasses-watch
+# Renumbering an image keeps its heading. Images not listed here show no heading.
+
+tent-mode-interactions: "Tent Mode: Foldable Phone Interactions"
+glasses-watch: "Smartwatch-Assisted Gestures for Smart Glasses"
+two-ray-selection: "Depth-Aware Object Selection"
+spidervision: "SpiderVision: Eyes on the Back of Your Head"
+vr-planet: "VR Planet: Feet Interaction in VR"
+hand-proximate-user-interfaces: "Hand Proximate User Interfaces"
