@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<div style="text-align: justify;">
+<div style="text-align: left;">
 <p>I research, design, and develop interactive systems and user experience for emerging technologies and products.</p>
 
 {% include slideshow.html %}

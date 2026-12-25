@@ -63,5 +63,25 @@
   &--lg {
     padding-right: 2em;
     font-weight: 700;
+
+    // Keep every menu link visible on phones
+    @media (max-width: 600px) {
+      padding-right: 0;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .greedy-nav .visible-links & a {
+      margin-left: 0.6rem;
+      margin-right: 0.6rem;
+    }
+
+    .greedy-nav .visible-links &:first-child a {
+      margin-left: 0;
+    }
+
+    .greedy-nav .visible-links &:last-child a {
+      margin-right: 0;
+    }
   }
 }
