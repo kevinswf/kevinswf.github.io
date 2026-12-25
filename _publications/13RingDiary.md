@@ -1,7 +1,9 @@
 ---
 title: "One Ring to Rule Them All: An Empirical Understanding of Day-to-Day Smartring Usage Through In-Situ Diary Study"
 collection: publications
-permalink: /publications/Ring Diary
+permalink: /publications/RingDiary
+redirect_from:
+  - "/publications/Ring Diary"
 excerpt: "<div style='display: flex; align-items: center;'><img style='float: left; margin-right: 20px; margin-bottom: 10px;' src='/images/ringdiary.png'> Through a diary study research method, we provide an insight of the potential tasks, daily activities, connected devices, and interactions of smart ring usage in daily life.</div>"
 date: 2022-04-27
 venue: "IMWUT/Ubicomp"
