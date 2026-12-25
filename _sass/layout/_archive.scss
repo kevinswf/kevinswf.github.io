@@ -102,6 +102,20 @@
     padding-right: $right-sidebar-width-wide;
   }
 
+  // On phones, put the description below its image.
+  // !important is needed to override the inline styles in each excerpt.
+  @media (max-width: 600px) {
+    div[style*="flex"] {
+      display: block !important;
+    }
+
+    div[style*="flex"] img {
+      display: block;
+      float: none !important;
+      margin: 0 0 0.75em !important;
+    }
+  }
+
   .page__meta {
     margin: 0 0 4px;
   }
